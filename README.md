@@ -3,7 +3,7 @@
 *A clean, responsive personal portfolio built with HTML, CSS and JavaScript.*
 
 ## Live Deployment
-- Add your live deployment link here (GitHub Pages / Netlify / Vercel)
+https://manaswinidharanipragada05.github.io/Manaswini-portfolio/
 
 ## GitHub Repository
 - Add your repository link here
