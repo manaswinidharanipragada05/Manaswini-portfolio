@@ -6,7 +6,7 @@
 https://manaswinidharanipragada05.github.io/Manaswini-portfolio/
 
 ## GitHub Repository
-- Add your repository link here
+https://github.com/manaswinidharanipragada05/Manaswini-portfolio
 
 ## Technologies Used
 - HTML5, CSS3 (Flexbox & Grid), JavaScript (ES6)
